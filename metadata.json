@@ -1,0 +1,6 @@
+{
+  "name": "Handwritten Notes",
+  "description": "Feature-rich handwritten note-taking app with multi-tool drawing canvas, smart vector shapes, image attachments, PDF export, and Gemini OCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
